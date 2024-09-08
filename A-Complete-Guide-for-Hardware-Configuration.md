@@ -21,10 +21,10 @@ The Robot Controller and Driver Station can also be a smartphone, hence the diff
 ## Updating Control Hub
 1. [Download the REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client/)
 2. Turn on the Control Hub
-3. Open the REV Hardware Client, and press Update on anything you see (except if it's the Robot Controller app and your repository is forked from the FtcRobotController repository (it should be, but isn't in 2023-2024), in which case [follow this guide](https://ftc-docs.firstinspires.org/en/latest/programming_resources/tutorial_specific/android_studio/fork_and_clone_github_repository/Fork-and-Clone-From-GitHub.html) to update.)
+3. Open the REV Hardware Client, and press Update on anything you see (except if it's the Robot Controller app and your repository is forked from the FtcRobotController repository (it should be, but isn't in 2024-2025), in which case [follow this guide](https://ftc-docs.firstinspires.org/en/latest/programming_resources/tutorial_specific/android_studio/fork_and_clone_github_repository/Fork-and-Clone-From-GitHub.html) to update.)
 
 ## Set up and Update Driver Station
-1. Find a USB-A to USB-C cable (the ones we're using in 2023 to 2024 should be orange, but if you can't find this someone's phone charger is likely to be identical)
+1. Find a USB-A to USB-C cable (the ones we're using in 2024 to 2025 should be orange, but if you can't find this someone's phone charger is likely to be identical)
 2. Charge the Driver Hub by connecting the USB-C end into the Driver Hub and the USB-A end into your computer or a charger
 3. Turn the Driver Hub on with the power button
 4. Swipe from the very top of the screen to down, and hold down the WiFi icon.
@@ -45,7 +45,7 @@ Be not afraid of wiring - it seems like the hardest part of the process, but is 
 * [Link that contains links to the official FTC documentation for wiring.](https://ftc-docs.firstinspires.org/en/latest/hardware_and_software_configuration/connecting_devices/index.html)
 
 The guide for motors is entirely wrong. 
-* No adapter is necessary for FTC REV HD and Core motors. (which we are using in the 2023 to 2024 season, and will use for the foreseeable future)
+* No adapter is necessary for FTC REV HD and Core motors. (which we are using in the 2024 to 2025 season, and will use for the foreseeable future)
 * Simply plug a 4 pin JST cable and a JST VH cable into the motor and then connect them into the motor ports. 
 
 ## Connect two Hubs (If using two Expansion Hubs, or one Control Hub and one Expansion Hub) 
@@ -71,7 +71,7 @@ Make sure to standardize the naming of your hardware devices, record the names s
 [Source](https://docs.revrobotics.com/duo-control/driver-hub-gs#connecting-gamepads)
 
 ## Installing code into Control Hub
-1. Find a USB-A to USB-C cable (the ones we're using in 2023 to 2024 should be orange)
+1. Find a USB-A to USB-C cable (the ones we're using in 2024 to 2025 should be orange)
 2. Connect the USB-C end into the Control Hub, and the USB-A end into your computer. (Use an adapter if necessary)
 3. If done correctly, Android Studio should display "REV Control Hub v1.0" next to the green Run button.
 4. Press green Run button

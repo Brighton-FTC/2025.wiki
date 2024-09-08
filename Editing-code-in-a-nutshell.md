@@ -1,4 +1,4 @@
-## 🥜 Editing code: in a nutshell
+# 🥜 Editing code: in a nutshell
 
 |Table of Contents|
 |-|
@@ -332,6 +332,6 @@ public class LiftComponent {
 |---|---|
 |![image](https://user-images.githubusercontent.com/69071853/204124873-1c2ea75e-f9a6-4b9a-bdd1-50e525ccccd2.png)|![image](https://user-images.githubusercontent.com/69071853/204124885-063de5b4-6c07-45bb-969b-514919b44e49.png)|
 
-2. [Install the code onto the robot as shown here](https://github.com/Brighton-FTC/2024/wiki/Running-Code-on-a-Robot).
+2. [Install the code onto the robot as shown here](https://github.com/Brighton-FTC/2025/wiki/Running-Code-on-a-Robot).
 
-### Finally, please make sure you [save and upload your changes.](https://github.com/Brighton-FTC/2024/wiki/Saving-and-Uploading-Code)
+### Finally, please make sure you [save and upload your changes.](https://github.com/Brighton-FTC/2025/wiki/Saving-and-Uploading-Code)

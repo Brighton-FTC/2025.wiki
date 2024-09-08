@@ -6,7 +6,7 @@
 ---
 ## Central FTC <abbr title="Application Programming Interface">API</abbr>
 * [FTC Javadoc](https://javadoc.io/doc/org.firstinspires.ftc) - The documentation for each function in the FTC's core code. For advanced users only.
-* [Sample OpModes](https://github.com/Brighton-FTC/2024/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples) - In your copy of the code, remove the line `@Disabled` in an OpMode then run it. Contains many snippets of sample code.
+* [Sample OpModes](https://github.com/Brighton-FTC/2025/tree/master/FtcRobotController/src/main/java/org/firstinspires/ftc/robotcontroller/external/samples) - In your copy of the code, remove the line `@Disabled` in an OpMode then run it. Contains many snippets of sample code.
 ---
 ## General
 * [FTC Control System Wiki](https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki) - Detailed development environment information
