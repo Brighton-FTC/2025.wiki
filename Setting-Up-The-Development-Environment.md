@@ -16,6 +16,7 @@
       * Type and select `Brighton-FTC/2024`
       * In the address box, select all and `Ctrl+V`. This pastes the path of the project folder you created.
       * Click "Clone".
+          * N.B. If the school's SSL certificate blocks the cloning, the instructions [here](https://github.com/desktop/desktop/issues/9293#issuecomment-607357181) worked for me to resolve it.
       <!-- * ![image](https://user-images.githubusercontent.com/69071853/200111214-b46401a5-c88a-465b-a386-94ef091b9565.png)
       * Select "For my own purposes" if it this shows up, then continue.
       * ![image](https://user-images.githubusercontent.com/69071853/200111260-f3630312-dd26-484f-9c57-5480f72198cf.png)
